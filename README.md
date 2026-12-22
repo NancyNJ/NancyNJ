@@ -1,7 +1,11 @@
-<h1>   Hi, I'm Nancy, an  IT Support Analyst, Business Ops and Administration 
+<h1>   Hi, I'm Nancy, a cybersecurity and IT Business Ops Professional
+
+  -Western Governors University - MS Cybersecurity and Information Assurance
   
   - Western Governors University - BS BA, ITM
   - Presbyterian University of East Africa
+  - Comptia PenTest+
+  - Comptia CysA+
   - Google IT Support Certification
  - Course Careers Information Technology Course
  
