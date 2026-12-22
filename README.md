@@ -1,4 +1,4 @@
-<h1>   Hi, I'm Nancy, a cybersecurity and IT Business Ops Professional
+<h1>   Hi, I'm Nancy, a cybersecurity analyst and IT Business Ops Professional
 
   -Western Governors University - MS Cybersecurity and Information Assurance
   
